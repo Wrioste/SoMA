@@ -125,12 +125,15 @@ python tools/test.py \
 If you find our work helpful, please consider citing:
 
 ```bibtex
-@article{huang2026soma,
-  title={SoMA: A Real-to-Sim Neural Simulator for Robotic Soft-body Manipulation},
-  author={Huang, Mu and Wang, Hui and Ren, Kerui and Xu, Linning and Zhou, Yunsong and Yu, Mulin and Dai, Bo and Pang, Jiangmiao},
-  journal={arXiv preprint arXiv:2602.02402},
-  year={2026}
+@InProceedings{pmlr-v306-huang26bh,
+  title     = {{S}o{MA}: A Real-to-Sim Neural Simulator for Robotic Soft-Body Manipulation},
+  author    = {Huang, Mu and Wang, Hui and Ren, Kerui and Xu, Linning and Zhou, Yunsong and Yu, Mulin and Dai, Bo and Pang, Jiangmiao},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  pages     = {47834--47850},
+  year      = {2026},
+  volume    = {306},
+  series    = {Proceedings of Machine Learning Research},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v306/huang26bh.html}
 }
 ```
-
-We will update the citation once the ICML 2026 proceedings version is available.
